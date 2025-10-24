@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>正在跳转...</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #fff5f7 0%, #ffe4ec 50%, #ffd6e0 100%);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            cursor: pointer;
+        }
+        
+        .message {
+            text-align: center;
+            padding: 20px;
+            color: #ff69b4;
+            font-size: clamp(16px, 4vw, 24px);
+            font-weight: 500;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.7;
+            }
+        }
+    </style>
+</head>
+<body onclick="redirect()">
+    <div class="message">正在跳转至目标网站... 未跳转请点击页面</div>
+    
+    <script>
+        const targetUrl = 'https://report.dhaitun.com/dist/#/pages/product_summary/marriage?productLinkId=1707239644364021143';
+        
+        function redirect() {
+            window.location.href = targetUrl;
+        }
+        
+        redirect();
+    </script>
+</body>
+</html>
